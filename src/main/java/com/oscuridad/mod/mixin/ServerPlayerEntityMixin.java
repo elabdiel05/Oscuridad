@@ -22,7 +22,7 @@ public abstract class ServerPlayerEntityMixin {
         self.totalExperience = oldPlayer.totalExperience;
         self.experienceProgress = oldPlayer.experienceProgress;
         self.setScore(oldPlayer.getScore());
-        self.displayClientMessage(Component.translatable("message.oscuridad-mod.soulbound_consumed")
-                .withStyle(ChatFormatting.DARK_RED), true);
+        self.sendSystemMessage(Component.translatable("message.oscuridad-mod.soulbound_consumed")
+                .withStyle(ChatFormatting.DARK_RED));
     }
 }

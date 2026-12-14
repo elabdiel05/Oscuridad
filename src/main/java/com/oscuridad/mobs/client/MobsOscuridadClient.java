@@ -10,10 +10,10 @@ import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.fabricmc.fabric.api.client.networking.v1.ClientPlayNetworking;
 import net.fabricmc.fabric.api.client.rendering.v1.ModelLayerRegistry;
 import net.fabricmc.fabric.api.client.rendering.v1.EntityRendererRegistry;
-import net.fabricmc.fabric.api.client.rendering.v1.HudElementRegistry;
-import net.minecraft.resources.Identifier;
 import net.minecraft.ChatFormatting;
+import net.fabricmc.fabric.api.client.rendering.v1.hud.HudElementRegistry;
 import net.minecraft.client.Minecraft;
+import net.minecraft.resources.Identifier;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.model.geom.ModelLayerLocation;
 import net.minecraft.client.renderer.entity.NoopRenderer;
@@ -84,6 +84,6 @@ public class MobsOscuridadClient {
         Component label = Component.literal("[ESPACIO] ").withStyle(ChatFormatting.RED, ChatFormatting.BOLD)
                 .append(Component.literal("PARA LIBERARTE").withStyle(ChatFormatting.WHITE));
         int textW = client.font.width(label);
-        ctx.drawString(client.font, label, (sw - textW) / 2, y - 13, 0xFFFFFFFF);
+        ctx.text(client.font, label, (sw - textW) / 2, y - 13, 0xFFFFFFFF);
     }
 }

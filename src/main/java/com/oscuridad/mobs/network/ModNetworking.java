@@ -7,8 +7,8 @@ import net.minecraft.server.level.ServerPlayer;
 
 public final class ModNetworking {
     public static void registerCommon() {
-        PayloadTypeRegistry.playS2C().register(CarapaceSyncPayload.ID, CarapaceSyncPayload.CODEC);
-        PayloadTypeRegistry.playC2S().register(CarapaceMashPayload.ID, CarapaceMashPayload.CODEC);
+        PayloadTypeRegistry.clientboundPlay().register(CarapaceSyncPayload.ID, CarapaceSyncPayload.CODEC);
+        PayloadTypeRegistry.serverboundPlay().register(CarapaceMashPayload.ID, CarapaceMashPayload.CODEC);
 
         ServerPlayNetworking.registerGlobalReceiver(CarapaceMashPayload.ID, (payload, context) -> {
             ServerPlayer player = context.player();

@@ -40,11 +40,11 @@ public final class ModItems {
     }
 
     public static void registerSpawnEggs() {
-        SONIC_LARVA_SPAWN_EGG = register("sonic_larva_spawn_egg", s -> new SpawnEggItem(ModEntities.SONIC_LARVA, s));
-        ARTERY_SPAWN_EGG = register("artery_spawn_egg", s -> new SpawnEggItem(ModEntities.ARTERY, s));
-        ABYSSAL_BRAIN_SPAWN_EGG = register("abyssal_brain_spawn_egg", s -> new SpawnEggItem(ModEntities.ABYSSAL_BRAIN, s));
-        ABYSSAL_WATCHER_SPAWN_EGG = register("abyssal_watcher_spawn_egg", s -> new SpawnEggItem(ModEntities.ABYSSAL_WATCHER, s));
-        BONE_CARAPACE_SPAWN_EGG = register("bone_carapace_spawn_egg", s -> new SpawnEggItem(ModEntities.BONE_CARAPACE, s));
+        SONIC_LARVA_SPAWN_EGG = register("sonic_larva_spawn_egg", s -> new SpawnEggItem(s.spawnEgg(ModEntities.SONIC_LARVA)));
+        ARTERY_SPAWN_EGG = register("artery_spawn_egg", s -> new SpawnEggItem(s.spawnEgg(ModEntities.ARTERY)));
+        ABYSSAL_BRAIN_SPAWN_EGG = register("abyssal_brain_spawn_egg", s -> new SpawnEggItem(s.spawnEgg(ModEntities.ABYSSAL_BRAIN)));
+        ABYSSAL_WATCHER_SPAWN_EGG = register("abyssal_watcher_spawn_egg", s -> new SpawnEggItem(s.spawnEgg(ModEntities.ABYSSAL_WATCHER)));
+        BONE_CARAPACE_SPAWN_EGG = register("bone_carapace_spawn_egg", s -> new SpawnEggItem(s.spawnEgg(ModEntities.BONE_CARAPACE)));
     }
 
     public static void init() { registerSpawnEggs(); }

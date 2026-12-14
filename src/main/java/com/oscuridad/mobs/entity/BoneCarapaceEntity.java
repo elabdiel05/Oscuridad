@@ -87,7 +87,7 @@ public class BoneCarapaceEntity extends Monster {
             Vec3 push = this.position().subtract(player.position()).normalize().scale(0.9);
             this.push(push.x, 0.35, push.z);
             this.hurtServer(sw, sw.damageSources().playerAttack(player), 8.0f);
-            this.playSound(SoundEvents.ITEM_BREAK.value().value(), 1.2f, 0.8f);
+            this.playSound(SoundEvents.ITEM_BREAK.value(), 1.2f, 0.8f);
         }
     }
 

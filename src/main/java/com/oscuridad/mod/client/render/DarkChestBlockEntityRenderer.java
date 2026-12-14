@@ -7,7 +7,8 @@ import com.oscuridad.mod.block.ModBlocks;
 import com.oscuridad.mod.blockentity.DarkChestBlockEntity;
 import net.minecraft.client.model.geom.ModelLayers;
 import net.minecraft.client.model.geom.ModelPart;
-import net.minecraft.client.renderer.rendertype.RenderType.RenderType;
+import net.minecraft.client.renderer.rendertype.RenderType;
+import net.minecraft.client.renderer.rendertype.RenderTypes;
 import net.minecraft.client.renderer.SubmitNodeCollector;
 import net.minecraft.client.renderer.blockentity.BlockEntityRenderer;
 import net.minecraft.client.renderer.blockentity.BlockEntityRendererProvider;
@@ -103,7 +104,7 @@ public class DarkChestBlockEntityRenderer implements BlockEntityRenderer<DarkChe
         lid.xRot = -(open * (float) (Math.PI / 2));
         lock.xRot = lid.xRot;
 
-        RenderType renderType = RenderType.entityCutout(texture);
+        RenderType renderType = RenderTypes.entityCutout(texture);
         collector.submitModelPart(model.getChild("bottom"), poseStack, renderType, state.lightCoords, OverlayTexture.NO_OVERLAY, null);
         collector.submitModelPart(lid, poseStack, renderType, state.lightCoords, OverlayTexture.NO_OVERLAY, null);
         collector.submitModelPart(lock, poseStack, renderType, state.lightCoords, OverlayTexture.NO_OVERLAY, null);
