@@ -1,4 +1,4 @@
-﻿package com.oscuridad.mobs.entity;
+package com.oscuridad.mobs.entity;
 
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.sounds.SoundEvents;

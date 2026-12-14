@@ -1,4 +1,4 @@
-﻿package com.oscuridad.mod.item;
+package com.oscuridad.mod.item;
 
 import com.oscuridad.mod.OscuridadMod;
 import com.oscuridad.mod.block.ModBlocks;

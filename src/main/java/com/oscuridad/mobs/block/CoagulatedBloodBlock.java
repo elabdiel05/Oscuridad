@@ -1,4 +1,4 @@
-﻿package com.oscuridad.mobs.block;
+package com.oscuridad.mobs.block;
 
 import com.oscuridad.mobs.entity.ArteryEntity;
 import com.oscuridad.mobs.registry.ModEntities;

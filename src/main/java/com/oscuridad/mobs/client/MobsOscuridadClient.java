@@ -1,4 +1,4 @@
-﻿package com.oscuridad.mobs.client;
+package com.oscuridad.mobs.client;
 
 import com.oscuridad.mobs.MobsOscuridad;
 import com.oscuridad.mobs.client.model.OrganicMobModel;
@@ -14,7 +14,7 @@ import net.fabricmc.fabric.api.client.rendering.v1.HudElementRegistry;
 import net.minecraft.resources.Identifier;
 import net.minecraft.ChatFormatting;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.GuiGraphicsExtractorExtractor;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.model.geom.ModelLayerLocation;
 import net.minecraft.client.renderer.entity.NoopRenderer;
 import net.minecraft.network.chat.Component;

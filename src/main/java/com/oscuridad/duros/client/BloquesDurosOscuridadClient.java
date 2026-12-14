@@ -1,4 +1,4 @@
-﻿package com.oscuridad.duros.client;
+package com.oscuridad.duros.client;
 
 import com.oscuridad.duros.client.particle.AbyssalShriekParticle;
 import com.oscuridad.duros.client.particle.AbyssalVibrationParticle;

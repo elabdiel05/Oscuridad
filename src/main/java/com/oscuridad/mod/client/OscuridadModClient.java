@@ -1,4 +1,4 @@
-﻿package com.oscuridad.mod.client;
+package com.oscuridad.mod.client;
 
 import com.oscuridad.duros.client.BloquesDurosOscuridadClient;
 import com.oscuridad.mobs.client.MobsOscuridadClient;

@@ -1,4 +1,4 @@
-﻿package com.oscuridad.mobs.registry;
+package com.oscuridad.mobs.registry;
 
 import com.oscuridad.mobs.MobsOscuridad;
 import com.oscuridad.mobs.item.BandageItem;

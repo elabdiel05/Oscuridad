@@ -1,4 +1,4 @@
-﻿package com.oscuridad.duros.registry;
+package com.oscuridad.duros.registry;
 
 import com.oscuridad.duros.BloquesDurosOscuridad;
 import com.oscuridad.duros.block.AbyssalSculkCatalystBlock;

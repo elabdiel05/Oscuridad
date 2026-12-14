@@ -1,4 +1,4 @@
-﻿package com.oscuridad.mobs.entity;
+package com.oscuridad.mobs.entity;
 
 import com.oscuridad.mobs.network.CarapaceSyncPayload;
 import net.fabricmc.fabric.api.networking.v1.ServerPlayNetworking;
