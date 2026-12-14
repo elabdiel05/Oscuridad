@@ -63,7 +63,7 @@ public class MobsOscuridadClient {
             }
         });
 
-        HudRenderCallback.EVENT.register((GuiGraphicsExtractor, deltaTracker) -> renderCarapaceHud(GuiGraphicsExtractor));
+        HudElementRegistry.addLast(Identifier.fromNamespaceAndPath("mobs-oscuridad", "carapace_hud"), (guiGraphics, deltaTracker) -> renderCarapaceHud(guiGraphics));
     }
 
     private static void renderCarapaceHud(GuiGraphicsExtractor ctx) {
