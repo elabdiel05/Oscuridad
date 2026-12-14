@@ -1,4 +1,4 @@
-package com.oscuridad.mod.mixin;
+﻿package com.oscuridad.mod.mixin;
 
 import com.oscuridad.mod.block.ModBlocks;
 import net.minecraft.world.entity.player.Player;
@@ -19,7 +19,7 @@ public abstract class CraftingScreenHandlerMixin {
     private void oscuridad$allowModTables(Player player, CallbackInfoReturnable<Boolean> cir) {
         boolean valid = this.access.evaluate((level, pos) ->
                 ModBlocks.isModCraftingTable(level.getBlockState(pos))
-                        && player.canInteractWithBlock(pos, 4.0), false);
+                        && player.isWithinBlockInteractionRange(pos, 4.0), false);
         if (valid) cir.setReturnValue(true);
     }
 }

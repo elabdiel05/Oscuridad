@@ -1,4 +1,4 @@
-package com.oscuridad.duros.registry;
+﻿package com.oscuridad.duros.registry;
 
 import com.oscuridad.duros.BloquesDurosOscuridad;
 import com.oscuridad.duros.block.AbyssalSculkCatalystBlock;
@@ -147,7 +147,7 @@ public final class ModBlocks {
         Registry.register(BuiltInRegistries.BLOCK, blockKey, block);
 
         ResourceKey<Item> itemKey = ResourceKey.create(Registries.ITEM, id);
-        BlockItem item = new BlockItem(block, new Item.Settings().setId(itemKey).useBlockDescriptionPrefix());
+        BlockItem item = new BlockItem(block, new Item.Properties().setId(itemKey).useBlockDescriptionPrefix());
         Registry.register(BuiltInRegistries.ITEM, itemKey, item);
         ITEMS.add(item);
 

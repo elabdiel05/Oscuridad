@@ -1,11 +1,10 @@
-package com.oscuridad.mod.item;
+﻿package com.oscuridad.mod.item;
 
 import com.oscuridad.mod.OscuridadMod;
 import com.oscuridad.mod.block.ModBlocks;
 import com.oscuridad.mod.block.WoodSet;
 import com.oscuridad.mod.effect.ModEffects;
-import net.fabricmc.fabric.api.registry.CompostingChanceRegistry;
-import net.fabricmc.fabric.api.registry.FuelRegistryEvents;
+import net.fabricmc.fabric.api.registry.CompostableRegistry;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
@@ -79,12 +78,8 @@ public final class ModItems {
     }
 
     public static void init() {
-        FuelRegistryEvents.BUILD.register((builder, context) -> {
-            builder.add(BLOODWOOD_STICK, 100);
-            builder.add(ABYSSAL_STICK, 100);
-        });
 
-        CompostingChanceRegistry compost = CompostingChanceRegistry.INSTANCE;
+        CompostableRegistry compost = CompostableRegistry.INSTANCE;
         for (WoodSet set : new WoodSet[]{ModBlocks.BLOODWOOD, ModBlocks.ABYSSAL}) {
             compost.add(set.leaves().asItem(), 0.3f);
             compost.add(set.sapling().asItem(), 0.3f);

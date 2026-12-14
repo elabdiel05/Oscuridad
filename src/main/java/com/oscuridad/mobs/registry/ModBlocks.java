@@ -1,4 +1,4 @@
-package com.oscuridad.mobs.registry;
+﻿package com.oscuridad.mobs.registry;
 
 import com.oscuridad.mobs.MobsOscuridad;
 import com.oscuridad.mobs.block.CoagulatedBloodBlock;
@@ -46,7 +46,7 @@ public final class ModBlocks {
         Registry.register(BuiltInRegistries.BLOCK, blockKey, block);
 
         ResourceKey<Item> itemKey = ResourceKey.create(Registries.ITEM, id);
-        BlockItem item = new BlockItem(block, new Item.Settings().setId(itemKey).useBlockDescriptionPrefix());
+        BlockItem item = new BlockItem(block, new Item.Properties().setId(itemKey).useBlockDescriptionPrefix());
         Registry.register(BuiltInRegistries.ITEM, itemKey, item);
         ITEMS.add(item);
         return block;

@@ -1,4 +1,4 @@
-package com.oscuridad.mobs.registry;
+﻿package com.oscuridad.mobs.registry;
 
 import com.oscuridad.mobs.MobsOscuridad;
 import com.oscuridad.mobs.item.BandageItem;
@@ -30,10 +30,10 @@ public final class ModItems {
     public static Item ABYSSAL_WATCHER_SPAWN_EGG;
     public static Item BONE_CARAPACE_SPAWN_EGG;
 
-    public static Item register(String name, Function<Item.Settings, Item> factory) {
+    public static Item register(String name, Function<Item.Properties, Item> factory) {
         Identifier id = MobsOscuridad.id(name);
         ResourceKey<Item> key = ResourceKey.create(Registries.ITEM, id);
-        Item item = factory.apply(new Item.Settings().setId(key));
+        Item item = factory.apply(new Item.Properties().setId(key));
         Registry.register(BuiltInRegistries.ITEM, key, item);
         ITEMS.add(item);
         return item;

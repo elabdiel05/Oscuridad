@@ -1,4 +1,4 @@
-package com.oscuridad.mod.mixin;
+﻿package com.oscuridad.mod.mixin;
 
 import com.oscuridad.mod.effect.SoulboundHolder;
 import net.minecraft.ChatFormatting;

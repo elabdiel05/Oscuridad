@@ -1,4 +1,4 @@
-package com.oscuridad.mobs.entity;
+﻿package com.oscuridad.mobs.entity;
 
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.sounds.SoundEvents;
@@ -69,7 +69,7 @@ public class AbyssalBrainEntity extends Monster {
 
                 this.resetFallDistance();
                 this.setDeltaMovement(Vec3.ZERO);
-                this.hasImpulse = true;
+                this.needsSync = true;
                 Vec3 look = this.attachedHost.getViewVector(1.0f);
                 double hx = this.attachedHost.getX() + look.x * 0.25;
                 double hy = this.attachedHost.getEyeY() - 0.2;
@@ -89,7 +89,7 @@ public class AbyssalBrainEntity extends Monster {
                     if (d < 16.0 && this.onGround() && jumpCooldown == 0) {
                         Vec3 jump = p.getEyePosition().subtract(this.position()).normalize().scale(0.75);
                         this.setDeltaMovement(jump.x, 0.55, jump.z);
-                        this.hasImpulse = true;
+                        this.needsSync = true;
                         jumpCooldown = 20;
                     }
                     if (this.getBoundingBox().inflate(0.45).intersects(p.getBoundingBox())) {

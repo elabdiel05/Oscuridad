@@ -1,4 +1,4 @@
-package com.oscuridad.mobs.client;
+﻿package com.oscuridad.mobs.client;
 
 import com.oscuridad.mobs.MobsOscuridad;
 import com.oscuridad.mobs.client.model.OrganicMobModel;
@@ -8,12 +8,13 @@ import com.oscuridad.mobs.network.CarapaceSyncPayload;
 import com.oscuridad.mobs.registry.ModEntities;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.fabricmc.fabric.api.client.networking.v1.ClientPlayNetworking;
-import net.fabricmc.fabric.api.client.rendering.v1.EntityModelLayerRegistry;
+import net.fabricmc.fabric.api.client.rendering.v1.ModelLayerRegistry;
 import net.fabricmc.fabric.api.client.rendering.v1.EntityRendererRegistry;
-import net.fabricmc.fabric.api.client.rendering.v1.HudRenderCallback;
+import net.fabricmc.fabric.api.client.rendering.v1.HudElementRegistry;
+import net.minecraft.resources.Identifier;
 import net.minecraft.ChatFormatting;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.GuiGraphicsExtractorExtractor;
 import net.minecraft.client.model.geom.ModelLayerLocation;
 import net.minecraft.client.renderer.entity.NoopRenderer;
 import net.minecraft.network.chat.Component;
@@ -30,11 +31,11 @@ public class MobsOscuridadClient {
     private static boolean spaceWasDown = false;
 
     public static void initClientModule() {
-        EntityModelLayerRegistry.registerModelLayer(LARVA_LAYER, () -> OrganicMobModel.createBodyLayer(1));
-        EntityModelLayerRegistry.registerModelLayer(ARTERY_LAYER, () -> OrganicMobModel.createBodyLayer(2));
-        EntityModelLayerRegistry.registerModelLayer(BRAIN_LAYER, () -> OrganicMobModel.createBodyLayer(3));
-        EntityModelLayerRegistry.registerModelLayer(WATCHER_LAYER, () -> OrganicMobModel.createBodyLayer(4));
-        EntityModelLayerRegistry.registerModelLayer(CARAPACE_LAYER, () -> OrganicMobModel.createBodyLayer(5));
+        ModelLayerRegistry.registerModelLayer(LARVA_LAYER, () -> OrganicMobModel.createBodyLayer(1));
+        ModelLayerRegistry.registerModelLayer(ARTERY_LAYER, () -> OrganicMobModel.createBodyLayer(2));
+        ModelLayerRegistry.registerModelLayer(BRAIN_LAYER, () -> OrganicMobModel.createBodyLayer(3));
+        ModelLayerRegistry.registerModelLayer(WATCHER_LAYER, () -> OrganicMobModel.createBodyLayer(4));
+        ModelLayerRegistry.registerModelLayer(CARAPACE_LAYER, () -> OrganicMobModel.createBodyLayer(5));
 
         EntityRendererRegistry.register(ModEntities.SONIC_LARVA, ctx -> new SimpleOrganicRenderer<>(ctx, new OrganicMobModel<>(ctx.bakeLayer(LARVA_LAYER), 1), "sonic_larva.png", 0.3f));
         EntityRendererRegistry.register(ModEntities.ARTERY, ctx -> new SimpleOrganicRenderer<>(ctx, new OrganicMobModel<>(ctx.bakeLayer(ARTERY_LAYER), 2), "artery.png", 0.35f));
@@ -62,10 +63,10 @@ public class MobsOscuridadClient {
             }
         });
 
-        HudRenderCallback.EVENT.register((guiGraphics, deltaTracker) -> renderCarapaceHud(guiGraphics));
+        HudRenderCallback.EVENT.register((GuiGraphicsExtractor, deltaTracker) -> renderCarapaceHud(GuiGraphicsExtractor));
     }
 
-    private static void renderCarapaceHud(GuiGraphics ctx) {
+    private static void renderCarapaceHud(GuiGraphicsExtractor ctx) {
         if (!isGrabbed) return;
         Minecraft client = Minecraft.getInstance();
         int sw = client.getWindow().getGuiScaledWidth();

@@ -1,4 +1,4 @@
-package com.oscuridad.mobs.block;
+﻿package com.oscuridad.mobs.block;
 
 import com.oscuridad.mobs.entity.ArteryEntity;
 import com.oscuridad.mobs.registry.ModEntities;
@@ -23,11 +23,11 @@ public class CoagulatedBloodBlock extends Block {
         var silkTouch = level.registryAccess().lookupOrThrow(Registries.ENCHANTMENT).get(Enchantments.SILK_TOUCH);
         boolean hasSilk = silkTouch.isPresent() && EnchantmentHelper.getItemEnchantmentLevel(silkTouch.get(), tool) > 0;
         if (!hasSilk) {
-            int count = 1 + level.random.nextInt(2);
+            int count = 1 + level.getRandom().nextInt(2);
             for (int i = 0; i < count; i++) {
                 ArteryEntity artery = ModEntities.ARTERY.create(level, EntitySpawnReason.TRIGGERED);
                 if (artery != null) {
-                    artery.snapTo(pos.getX() + 0.5, pos.getY() + 0.1, pos.getZ() + 0.5, level.random.nextFloat() * 360f, 0);
+                    artery.snapTo(pos.getX() + 0.5, pos.getY() + 0.1, pos.getZ() + 0.5, level.getRandom().nextFloat() * 360f, 0);
                     level.addFreshEntity(artery);
                 }
             }
