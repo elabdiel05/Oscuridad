@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": "oscuridad-mod:bloodwood_planks"
+  },
+  "result": {
+    "id": "oscuridad-mod:bloodwood_slab",
+    "count": 6
+  }
+}

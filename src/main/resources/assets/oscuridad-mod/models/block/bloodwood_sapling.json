@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "oscuridad-mod:block/bloodwood_sapling"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/wall_inventory",
+  "textures": {
+    "wall": "bloques-duros-oscuridad:block/dark_city_bricks"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "bloques-duros-oscuridad:block/abyssal_deepslate_tiles",
+    "top": "bloques-duros-oscuridad:block/abyssal_deepslate_tiles",
+    "side": "bloques-duros-oscuridad:block/abyssal_deepslate_tiles"
+  }
+}

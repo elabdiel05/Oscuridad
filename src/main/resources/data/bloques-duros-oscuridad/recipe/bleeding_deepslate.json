@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "#": "bloques-duros-oscuridad:abyssal_deepslate",
+    "R": "minecraft:redstone_block"
+  },
+  "pattern": [
+    "###",
+    "#R#",
+    "###"
+  ],
+  "result": {
+    "id": "bloques-duros-oscuridad:bleeding_deepslate",
+    "count": 8
+  }
+}

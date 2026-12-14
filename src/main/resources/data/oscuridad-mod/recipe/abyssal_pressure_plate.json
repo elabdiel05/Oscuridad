@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "##"
+  ],
+  "key": {
+    "#": "oscuridad-mod:abyssal_planks"
+  },
+  "result": {
+    "id": "oscuridad-mod:abyssal_pressure_plate",
+    "count": 1
+  }
+}

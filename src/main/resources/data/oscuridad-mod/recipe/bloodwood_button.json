@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "oscuridad-mod:bloodwood_planks"
+  ],
+  "result": {
+    "id": "oscuridad-mod:bloodwood_button",
+    "count": 1
+  }
+}

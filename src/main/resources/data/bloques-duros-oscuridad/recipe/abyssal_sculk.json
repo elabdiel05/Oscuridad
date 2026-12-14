@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "minecraft:sculk",
+    "minecraft:black_dye"
+  ],
+  "result": {
+    "id": "bloques-duros-oscuridad:abyssal_sculk",
+    "count": 1
+  }
+}

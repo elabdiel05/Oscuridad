@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "#": "bloques-duros-oscuridad:dark_city_bricks_slab"
+  },
+  "pattern": [
+    "#",
+    "#"
+  ],
+  "result": {
+    "id": "bloques-duros-oscuridad:chiseled_dark_city_stone",
+    "count": 1
+  }
+}

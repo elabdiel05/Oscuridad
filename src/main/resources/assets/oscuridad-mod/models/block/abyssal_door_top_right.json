@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_top_right",
+  "textures": {
+    "bottom": "oscuridad-mod:block/abyssal_door_bottom",
+    "top": "oscuridad-mod:block/abyssal_door_top"
+  }
+}

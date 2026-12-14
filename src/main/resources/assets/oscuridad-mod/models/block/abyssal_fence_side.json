@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/fence_side",
+  "textures": {
+    "texture": "oscuridad-mod:block/abyssal_planks"
+  }
+}

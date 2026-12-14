@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:stick",
+    "oscuridad-mod:bloodwood_stick",
+    "oscuridad-mod:abyssal_stick"
+  ]
+}

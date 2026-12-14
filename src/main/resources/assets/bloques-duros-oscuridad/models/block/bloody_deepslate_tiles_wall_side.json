@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/template_wall_side",
+  "textures": {
+    "wall": "bloques-duros-oscuridad:block/bloody_deepslate_tiles"
+  }
+}

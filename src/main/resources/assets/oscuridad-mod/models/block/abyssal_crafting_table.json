@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "oscuridad-mod:block/abyssal_crafting_table_front",
+    "down": "oscuridad-mod:block/abyssal_planks",
+    "up": "oscuridad-mod:block/abyssal_crafting_table_top",
+    "north": "oscuridad-mod:block/abyssal_crafting_table_front",
+    "south": "oscuridad-mod:block/abyssal_crafting_table_side",
+    "east": "oscuridad-mod:block/abyssal_crafting_table_side",
+    "west": "oscuridad-mod:block/abyssal_crafting_table_front"
+  }
+}

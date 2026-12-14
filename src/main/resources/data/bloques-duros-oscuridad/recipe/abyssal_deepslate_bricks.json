@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "#": "bloques-duros-oscuridad:polished_abyssal_deepslate"
+  },
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "result": {
+    "id": "bloques-duros-oscuridad:abyssal_deepslate_bricks",
+    "count": 4
+  }
+}

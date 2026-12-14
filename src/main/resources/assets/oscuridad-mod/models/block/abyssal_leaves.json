@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/leaves",
+  "textures": {
+    "all": "oscuridad-mod:block/abyssal_leaves"
+  }
+}

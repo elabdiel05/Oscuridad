@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": "oscuridad-mod:abyssal_planks"
+  },
+  "result": {
+    "id": "oscuridad-mod:abyssal_slab",
+    "count": 6
+  }
+}

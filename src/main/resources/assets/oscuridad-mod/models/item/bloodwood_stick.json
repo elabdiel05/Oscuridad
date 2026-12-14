@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "oscuridad-mod:item/bloodwood_stick"
+  }
+}

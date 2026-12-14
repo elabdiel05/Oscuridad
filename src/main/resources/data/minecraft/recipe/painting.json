@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "#X#",
+    "###"
+  ],
+  "key": {
+    "#": "#oscuridad-mod:wooden_sticks",
+    "X": "#minecraft:wool"
+  },
+  "result": {
+    "id": "minecraft:painting",
+    "count": 1
+  }
+}

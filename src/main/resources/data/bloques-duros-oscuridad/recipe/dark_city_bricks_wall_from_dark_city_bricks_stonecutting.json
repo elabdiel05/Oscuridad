@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "bloques-duros-oscuridad:dark_city_bricks",
+  "result": {
+    "id": "bloques-duros-oscuridad:dark_city_bricks_wall",
+    "count": 1
+  }
+}

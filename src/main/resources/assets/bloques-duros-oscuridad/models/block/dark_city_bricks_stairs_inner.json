@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "bloques-duros-oscuridad:block/dark_city_bricks",
+    "top": "bloques-duros-oscuridad:block/dark_city_bricks",
+    "side": "bloques-duros-oscuridad:block/dark_city_bricks"
+  }
+}

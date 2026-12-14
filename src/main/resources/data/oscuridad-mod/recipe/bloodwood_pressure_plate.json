@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "##"
+  ],
+  "key": {
+    "#": "oscuridad-mod:bloodwood_planks"
+  },
+  "result": {
+    "id": "oscuridad-mod:bloodwood_pressure_plate",
+    "count": 1
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": "oscuridad-mod:abyssal_log"
+  },
+  "result": {
+    "id": "oscuridad-mod:abyssal_wood",
+    "count": 3
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/wall_inventory",
+  "textures": {
+    "wall": "bloques-duros-oscuridad:block/polished_abyssal_deepslate"
+  }
+}

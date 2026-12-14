@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "bloques-duros-oscuridad:abyssal_sculk"
+  ],
+  "result": {
+    "id": "bloques-duros-oscuridad:abyssal_sculk_vein",
+    "count": 3
+  }
+}

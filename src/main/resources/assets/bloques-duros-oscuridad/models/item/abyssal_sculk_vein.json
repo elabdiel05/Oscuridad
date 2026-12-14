@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bloques-duros-oscuridad:block/abyssal_sculk_vein"
+  }
+}

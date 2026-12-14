@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "planks",
+  "ingredients": [
+    "#oscuridad-mod:bloodwood_logs"
+  ],
+  "result": {
+    "id": "oscuridad-mod:bloodwood_planks",
+    "count": 4
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": "oscuridad-mod:stripped_bloodwood_log"
+  },
+  "result": {
+    "id": "oscuridad-mod:stripped_bloodwood_wood",
+    "count": 3
+  }
+}

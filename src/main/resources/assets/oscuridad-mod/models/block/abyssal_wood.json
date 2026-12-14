@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "side": "oscuridad-mod:block/abyssal_log",
+    "end": "oscuridad-mod:block/abyssal_log"
+  }
+}

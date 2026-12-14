@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "##",
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": "oscuridad-mod:bloodwood_planks"
+  },
+  "result": {
+    "id": "oscuridad-mod:bloodwood_door",
+    "count": 3
+  }
+}

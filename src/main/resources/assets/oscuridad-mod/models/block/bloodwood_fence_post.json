@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/fence_post",
+  "textures": {
+    "texture": "oscuridad-mod:block/bloodwood_planks"
+  }
+}

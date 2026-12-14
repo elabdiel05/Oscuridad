@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "XX",
+    " #",
+    " #"
+  ],
+  "key": {
+    "#": "#oscuridad-mod:wooden_sticks",
+    "X": "#minecraft:stone_tool_materials"
+  },
+  "result": {
+    "id": "minecraft:stone_hoe",
+    "count": 1
+  }
+}

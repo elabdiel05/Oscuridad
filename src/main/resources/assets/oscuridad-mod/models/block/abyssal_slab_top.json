@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "oscuridad-mod:block/abyssal_planks",
+    "top": "oscuridad-mod:block/abyssal_planks",
+    "side": "oscuridad-mod:block/abyssal_planks"
+  }
+}

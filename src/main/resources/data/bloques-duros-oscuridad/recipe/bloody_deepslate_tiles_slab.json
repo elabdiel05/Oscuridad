@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "#": "bloques-duros-oscuridad:bloody_deepslate_tiles"
+  },
+  "pattern": [
+    "###"
+  ],
+  "result": {
+    "id": "bloques-duros-oscuridad:bloody_deepslate_tiles_slab",
+    "count": 6
+  }
+}

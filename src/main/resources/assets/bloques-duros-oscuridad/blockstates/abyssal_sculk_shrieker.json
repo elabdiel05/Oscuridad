@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "shrieking=false": {
+      "model": "bloques-duros-oscuridad:block/abyssal_sculk_shrieker"
+    },
+    "shrieking=true": {
+      "model": "bloques-duros-oscuridad:block/abyssal_sculk_shrieker_active"
+    }
+  }
+}

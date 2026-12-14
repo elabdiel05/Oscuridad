@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "X",
+    "#"
+  ],
+  "key": {
+    "X": [
+      "minecraft:coal",
+      "minecraft:charcoal"
+    ],
+    "#": "#oscuridad-mod:wooden_sticks"
+  },
+  "result": {
+    "id": "minecraft:torch",
+    "count": 4
+  }
+}

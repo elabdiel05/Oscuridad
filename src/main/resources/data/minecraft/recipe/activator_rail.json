@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "XSX",
+    "X#X",
+    "XSX"
+  ],
+  "key": {
+    "X": "minecraft:iron_ingot",
+    "S": "#oscuridad-mod:wooden_sticks",
+    "#": "minecraft:redstone_torch"
+  },
+  "result": {
+    "id": "minecraft:activator_rail",
+    "count": 6
+  }
+}

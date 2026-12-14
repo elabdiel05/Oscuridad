@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "bloques-duros-oscuridad:abyssal_deepslate_bricks",
+  "result": {
+    "id": "bloques-duros-oscuridad:chiseled_abyssal_deepslate",
+    "count": 1
+  }
+}

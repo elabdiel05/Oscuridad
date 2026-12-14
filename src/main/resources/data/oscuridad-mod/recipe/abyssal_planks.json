@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "planks",
+  "ingredients": [
+    "#oscuridad-mod:abyssal_logs"
+  ],
+  "result": {
+    "id": "oscuridad-mod:abyssal_planks",
+    "count": 4
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "bloques-duros-oscuridad:polished_abyssal_deepslate_slab",
+    "bloques-duros-oscuridad:abyssal_deepslate_bricks_slab",
+    "bloques-duros-oscuridad:abyssal_deepslate_tiles_slab",
+    "bloques-duros-oscuridad:bloody_deepslate_bricks_slab",
+    "bloques-duros-oscuridad:bloody_deepslate_tiles_slab",
+    "bloques-duros-oscuridad:dark_city_bricks_slab"
+  ]
+}

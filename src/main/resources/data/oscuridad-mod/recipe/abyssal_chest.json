@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "# #",
+    "###"
+  ],
+  "key": {
+    "#": "oscuridad-mod:abyssal_planks"
+  },
+  "result": {
+    "id": "oscuridad-mod:abyssal_chest",
+    "count": 1
+  }
+}

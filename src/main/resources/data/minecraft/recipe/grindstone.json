@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "I-I",
+    "# #"
+  ],
+  "key": {
+    "I": "#oscuridad-mod:wooden_sticks",
+    "-": "minecraft:stone_slab",
+    "#": "#minecraft:planks"
+  },
+  "result": {
+    "id": "minecraft:grindstone",
+    "count": 1
+  }
+}

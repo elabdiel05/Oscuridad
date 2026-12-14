@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "bloques-duros-oscuridad:block/bloody_deepslate_bricks",
+    "top": "bloques-duros-oscuridad:block/bloody_deepslate_bricks",
+    "side": "bloques-duros-oscuridad:block/bloody_deepslate_bricks"
+  }
+}

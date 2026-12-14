@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/button_inventory",
+  "textures": {
+    "texture": "oscuridad-mod:block/bloodwood_planks"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "oscuridad-mod:block/bloodwood_slab"
+    },
+    "type=top": {
+      "model": "oscuridad-mod:block/bloodwood_slab_top"
+    },
+    "type=double": {
+      "model": "oscuridad-mod:block/bloodwood_planks"
+    }
+  }
+}

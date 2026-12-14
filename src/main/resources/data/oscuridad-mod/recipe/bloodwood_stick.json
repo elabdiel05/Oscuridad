@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "sticks",
+  "pattern": [
+    "#",
+    "#"
+  ],
+  "key": {
+    "#": "oscuridad-mod:bloodwood_planks"
+  },
+  "result": {
+    "id": "oscuridad-mod:bloodwood_stick",
+    "count": 4
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "oscuridad-mod:block/bloodwood_planks",
+    "top": "oscuridad-mod:block/bloodwood_planks",
+    "side": "oscuridad-mod:block/bloodwood_planks"
+  }
+}

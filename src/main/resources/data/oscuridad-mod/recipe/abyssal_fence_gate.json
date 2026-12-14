@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "/#/",
+    "/#/"
+  ],
+  "key": {
+    "#": "oscuridad-mod:abyssal_planks",
+    "/": "#oscuridad-mod:wooden_sticks"
+  },
+  "result": {
+    "id": "oscuridad-mod:abyssal_fence_gate",
+    "count": 1
+  }
+}

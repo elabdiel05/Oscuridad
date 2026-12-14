@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "oscuridad-mod",
+  "version": "${version}",
+  "name": "Oscuridad: Edición Completa",
+  "description": "Árboles Sangrientos y Abisales, Bloques Duros de Sculk Oscuro y Mobs de Terror Orgánico.",
+  "authors": ["Abdiel", "Oscuridad"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.oscuridad.mod.OscuridadMod"],
+    "client": ["com.oscuridad.mod.client.OscuridadModClient"]
+  },
+  "mixins": ["oscuridad-mod.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~26.1.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

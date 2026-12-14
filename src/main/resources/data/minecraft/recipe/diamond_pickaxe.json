@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "XXX",
+    " # ",
+    " # "
+  ],
+  "key": {
+    "#": "#oscuridad-mod:wooden_sticks",
+    "X": "#minecraft:diamond_tool_materials"
+  },
+  "result": {
+    "id": "minecraft:diamond_pickaxe",
+    "count": 1
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "bloques-duros-oscuridad:block/abyssal_reinforced_deepslate_top",
+    "bottom": "bloques-duros-oscuridad:block/abyssal_reinforced_deepslate_bottom",
+    "side": "bloques-duros-oscuridad:block/abyssal_reinforced_deepslate_side"
+  }
+}

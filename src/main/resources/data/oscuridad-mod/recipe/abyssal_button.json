@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "oscuridad-mod:abyssal_planks"
+  ],
+  "result": {
+    "id": "oscuridad-mod:abyssal_button",
+    "count": 1
+  }
+}

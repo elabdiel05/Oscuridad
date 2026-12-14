@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "bloques-duros-oscuridad:abyssal_sculk",
+    "minecraft:sculk_shrieker"
+  ],
+  "result": {
+    "id": "bloques-duros-oscuridad:abyssal_sculk_shrieker",
+    "count": 1
+  }
+}

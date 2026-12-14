@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "bloques-duros-oscuridad:block/bloody_deepslate_tiles_slab"
+    },
+    "type=top": {
+      "model": "bloques-duros-oscuridad:block/bloody_deepslate_tiles_slab_top"
+    },
+    "type=double": {
+      "model": "bloques-duros-oscuridad:block/bloody_deepslate_tiles"
+    }
+  }
+}

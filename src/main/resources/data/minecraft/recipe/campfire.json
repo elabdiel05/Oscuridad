@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " S ",
+    "SCS",
+    "LLL"
+  ],
+  "key": {
+    "S": "#oscuridad-mod:wooden_sticks",
+    "C": "#minecraft:coals",
+    "L": "#minecraft:logs"
+  },
+  "result": {
+    "id": "minecraft:campfire",
+    "count": 1
+  }
+}

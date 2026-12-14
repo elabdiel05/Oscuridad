@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "bloques-duros-oscuridad:block/abyssal_sculk"
+  }
+}

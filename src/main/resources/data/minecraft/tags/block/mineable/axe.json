@@ -1,0 +1,31 @@
+{
+  "replace": false,
+  "values": [
+    "#oscuridad-mod:bloodwood_logs",
+    "#oscuridad-mod:abyssal_logs",
+    "oscuridad-mod:bloodwood_planks",
+    "oscuridad-mod:abyssal_planks",
+    "oscuridad-mod:bloodwood_stairs",
+    "oscuridad-mod:abyssal_stairs",
+    "oscuridad-mod:bloodwood_slab",
+    "oscuridad-mod:abyssal_slab",
+    "oscuridad-mod:bloodwood_fence",
+    "oscuridad-mod:abyssal_fence",
+    "oscuridad-mod:bloodwood_fence_gate",
+    "oscuridad-mod:abyssal_fence_gate",
+    "oscuridad-mod:bloodwood_door",
+    "oscuridad-mod:abyssal_door",
+    "oscuridad-mod:bloodwood_trapdoor",
+    "oscuridad-mod:abyssal_trapdoor",
+    "oscuridad-mod:bloodwood_button",
+    "oscuridad-mod:abyssal_button",
+    "oscuridad-mod:bloodwood_pressure_plate",
+    "oscuridad-mod:abyssal_pressure_plate",
+    "oscuridad-mod:bloodwood_crafting_table",
+    "oscuridad-mod:abyssal_crafting_table",
+    "oscuridad-mod:bloodwood_chest",
+    "oscuridad-mod:abyssal_chest",
+    "oscuridad-mod:blood_apple_crop",
+    "oscuridad-mod:dark_blueberry_crop"
+  ]
+}

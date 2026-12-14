@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "bloques-duros-oscuridad:bloody_deepslate_bricks",
+  "result": {
+    "id": "bloques-duros-oscuridad:bloody_deepslate_bricks_wall",
+    "count": 1
+  }
+}

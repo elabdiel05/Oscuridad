@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "X",
+    "#",
+    "S"
+  ],
+  "key": {
+    "X": [
+      "minecraft:coal",
+      "minecraft:charcoal"
+    ],
+    "#": "#oscuridad-mod:wooden_sticks",
+    "S": "#minecraft:soul_fire_base_blocks"
+  },
+  "result": {
+    "id": "minecraft:soul_torch",
+    "count": 4
+  }
+}

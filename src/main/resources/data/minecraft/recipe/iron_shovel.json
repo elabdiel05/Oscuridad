@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "X",
+    "#",
+    "#"
+  ],
+  "key": {
+    "#": "#oscuridad-mod:wooden_sticks",
+    "X": "#minecraft:iron_tool_materials"
+  },
+  "result": {
+    "id": "minecraft:iron_shovel",
+    "count": 1
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "bloques-duros-oscuridad:polished_abyssal_deepslate",
+  "result": {
+    "id": "bloques-duros-oscuridad:polished_abyssal_deepslate_slab",
+    "count": 2
+  }
+}

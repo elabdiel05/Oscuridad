@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "bloques-duros-oscuridad:block/polished_abyssal_deepslate_slab"
+    },
+    "type=top": {
+      "model": "bloques-duros-oscuridad:block/polished_abyssal_deepslate_slab_top"
+    },
+    "type=double": {
+      "model": "bloques-duros-oscuridad:block/polished_abyssal_deepslate"
+    }
+  }
+}

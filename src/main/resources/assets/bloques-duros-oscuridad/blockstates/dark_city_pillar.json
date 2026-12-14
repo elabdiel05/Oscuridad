@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "bloques-duros-oscuridad:block/dark_city_pillar",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "bloques-duros-oscuridad:block/dark_city_pillar"
+    },
+    "axis=z": {
+      "model": "bloques-duros-oscuridad:block/dark_city_pillar",
+      "x": 90
+    }
+  }
+}
